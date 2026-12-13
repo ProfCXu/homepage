@@ -1,0 +1,89 @@
+PhD, Postdoc and Internship Opportunities
+Prof. Chang Xu, School of Computer Science, The University of Sydney
+========================================================================
+
+WHAT WE WORK ON
+
+Our group studies how machines can understand the world by bringing
+together many views of it. Current directions include:
+
+  - Multimodal and embodied AI: vision-language and
+    vision-language-action models, robots that see, understand
+    instructions and act
+  - Efficient deep learning: models that are fast and small enough
+    to run where they are needed
+  - Generative models: how diffusion models sample, generalise and
+    memorise, and how to use them responsibly
+  - Robust and trustworthy AI, and AI for science
+
+
+WHO WE ARE LOOKING FOR
+
+AI tools can now write code, run experiments and draft papers. That
+makes one thing more valuable, not less: people who think for
+themselves and can build things with their own hands.
+
+We are looking for students who:
+
+  - Get their hands dirty. You implement ideas yourself, run the
+    experiments yourself, and know your code well enough to explain
+    every line.
+  - Ask their own questions. When a result looks strange, you dig in
+    until you understand why, instead of moving on to the next
+    prompt.
+  - Read deeply. You can say what a paper really shows, what it
+    does not, and what you would try next.
+  - Use AI tools as tools. Coding assistants and language models are
+    welcome in our group, but you are the researcher: you decide what
+    to ask, check what comes back, and take responsibility for every
+    claim you make.
+
+If your plan is to let an automated pipeline generate ideas, code and
+papers for you, this group is not the right fit.
+
+A solid background in machine learning, mathematics and programming
+(e.g., PyTorch) is expected. Grades matter less than evidence that
+you have built and understood something on your own.
+
+
+POSITIONS
+
+PhD and MPhil students
+  Applicants should hold, or be close to completing, a Bachelor's or
+  Master's degree in computer science, electrical engineering,
+  mathematics or a related field. Outstanding applicants will be
+  supported to apply for scholarships that cover a living stipend and
+  tuition fees. See the University of Sydney scholarships pages for
+  current rates and deadlines.
+
+Postdoctoral researchers
+  For researchers with a PhD and a strong publication record in
+  machine learning or computer vision. Positions are advertised
+  through the University of Sydney careers site when funding is
+  available, but you are welcome to get in touch at any time.
+
+Research interns
+  For undergraduate and Master's students, and early-career
+  researchers, who want to spend a few months working on a research
+  project with the group, on site in Sydney or remotely.
+
+Thesis students
+  For undergraduate and Master's students at the University of Sydney
+  who are looking for a supervisor for their thesis or research
+  project.
+
+
+HOW TO APPLY
+
+Email c.xu [at] sydney.edu.au with the subject line
+"[PhD]", "[MPhil]", "[Postdoc]", "[Intern]" or "[Thesis]" followed by
+your name, and attach:
+
+  1. Your CV, including any publications.
+  2. Academic transcripts (Bachelor's and, if applicable, Master's).
+
+We read every email, but because of the volume we can only reply to
+applicants whose background fits the group.
+
+
+Homepage: https://changxu.xyz/
